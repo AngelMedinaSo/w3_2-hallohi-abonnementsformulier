@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>opdracht</title>
+  </head>
+  <body>
+    <h1>Hallo, hi!</h1>
+    <h4>
+      internet + bellen van Hallo Hi<br />
+      kies uit Sim only of een telefoon met abonnement<br />van HalloHi en
+      ontvang tijdelijk € 145 voordeel.
+    </h4>
+    <label for="voornaam">Voornaam:</label><br />
+    <input type="text" id="voornaam" name="voornaam" /><br />
+    <p>Note: mag geen cijfers bevatten</p>
+
+    <label for="achternaam">Achternaam:</label><br />
+    <input type="text" id="achternaam" name="achternaam" /><br />
+    <p>Note: mag geen cijfers bevatten</p>
+
+    <label for="aanhef">Aanhef:</label><br />
+    <select id="aanhef" name="aanhef">
+      <option value="Dhr" selected>Dhr.</option>
+      <option value="Mevr">Mevr.</option>
+      <option value="Anders">Anders</option></select
+    ><br />
+
+    <label for="straat">Straat met huisnummer:</label><br />
+    <input type="text" id="straat" name="straat" /><br />
+    <p>Voorbeeld: Stationsweg 12</p>
+
+    <label for="postcode">Postcode:</label><br />
+    <input type="text" id="postcode" name="postcode" /><br />
+    <p>Voorbeeld: 1234 AB</p>
+
+    <label for="woonplaats">Woonplaats:</label><br />
+    <input type="text" id="woonplaats" name="woonplaats" /><br />
+
+    <label for="land">Land:</label><br />
+    <input type="text" id="land" name="land" /><br />
+
+    <label for="iban">IBAN-nummer:</label><br />
+    <input type="text" id="iban" name="iban" maxlength="18" /><br />
+    <p>
+      Moet beginnen met 'NL', gevolgd door 2 cijfers, 4 hoofdletters en 10
+      cijfers. Maximaal 18 tekens.
+    </p>
+
+    <label for="abotype">Type abonnement:</label><br />
+    <select id="abotype" name="abotype">
+      <option value="Mobiel">Mobiel</option>
+      <option value="Glasvezel">Glasvezel</option>
+      <option value="TV">TV</option></select
+    ><br />
+
+    <label for="startdatum">Datum van ingang abonnement:</label><br />
+    <input type="date" id="startdatum" name="startdatum" /><br />
+    <p>Mag niet in het verleden liggen</p>
+
+    <label for="looptijd">Looptijd abonnement (maanden):</label><br />
+    <input type="number" id="looptijd" name="looptijd" /><br />
+    <p>Bijvoorbeeld: 12 maanden</p>
+
+    <label for="aantal">Aantal gebruikers op het abonnement:</label><br />
+    <input type="number" id="aantal" name="aantal" /><br />
+    <p>Maximaal 4, geen negatieve getallen</p>
+
+    <label for="email">E-mailadres:</label><br />
+    <input type="email" id="email" name="email" /><br />
+    <p>Verplicht voor communicatie</p>
+
+    <label for="wachtwoord">Wachtwoord aanmaken:</label><br />
+    <input type="password" id="wachtwoord" name="wachtwoord" /><br />
+    <p>Mag niet zichtbaar zijn tijdens het typen</p>
+
+    <button type="submit">Sluit abonnement af</button>
+  </body>
+</html>
